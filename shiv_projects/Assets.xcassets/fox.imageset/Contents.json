@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "Vulpes_vulpes_ssp_fulvus-removebg-preview.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "Vulpes_vulpes_ssp_fulvus-removebg-preview@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "Vulpes_vulpes_ssp_fulvus-removebg-preview@3x.png",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
